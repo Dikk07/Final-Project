@@ -1,0 +1,38 @@
+# Program Keuangan Harian Sederhana (Versi Aman)
+
+saldo = 0
+
+while True:
+    print("\n=== MENU KEUANGAN HARIAN ===")
+    print("1. Tambah Pemasukan")
+    print("2. Tambah Pengeluaran")
+    print("3. Lihat Saldo")
+    print("4. Keluar")
+
+    pilihan = input("Pilih menu (1-4): ")
+
+    if pilihan == "1":
+        try:
+            pemasukan = float(input("Masukkan jumlah pemasukan: "))
+            saldo += pemasukan
+            print("Pemasukan berhasil ditambahkan!")
+        except:
+            print("Input harus berupa angka!")
+
+    elif pilihan == "2":
+        try:
+            pengeluaran = float(input("Masukkan jumlah pengeluaran: "))
+            saldo -= pengeluaran
+            print("Pengeluaran berhasil dicatat!")
+        except:
+            print("Input harus berupa angka!")
+
+    elif pilihan == "3":
+        print("Saldo saat ini: Rp", saldo)
+
+    elif pilihan == "4":
+        print("Terima kasih telah menggunakan program ini.")
+        break
+
+    else:
+        print("Pilihan tidak valid! Silakan coba lagi.")
